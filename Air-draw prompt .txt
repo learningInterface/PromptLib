@@ -1,0 +1,26 @@
+Objective: Build a high-performance, viral-ready web application for "3D Neon Air Drawing" using real-time hand-tracking.
+
+The Scripting Prompt
+"Act as a Senior Creative Technologist. Write a single-file HTML5, CSS3, and JavaScript application that allows users to paint in mid-air using their webcam.
+
+1. Core Engine
+Library: Integrate MediaPipe Hands via CDN for low-latency palm and finger tracking.
+Rendering: Use a Canvas 2D API or p5.js layer for the drawing, and Three.js if necessary for 3D depth.
+Gesture Logic: Drawing is active ONLY when the Index Finger tip and Thumb tip are pinched together. If the hand is open or the pinch is released, the 'pen' should lift.
+2. Visual Aesthetic (The Viral Look)
+Background: Absolute #000000 (Pure Black) to maximize contrast.
+Neon Stroke: The drawing line must be a vibrant Neon Cyan (#00FFFF) or Electric Pink (#FF00FF).
+Glow Engine: Apply a heavy CSS/Canvas filter: shadowBlur: 25px, shadowColor: [Stroke Color]. Each line segment should look like a glowing light tube.
+Webcam Integration: Display the webcam feed mirrored and at 15% opacity in the background so the user can see their hand positioning without distracting from the neon art.
+3. Interaction & UX
+Smoothing: Implement a Lerp (Linear Interpolation) algorithm to remove jitter from the hand sensor data, ensuring silky-smooth curves.
+Mirroring: The camera feed and the drawing coordinates must be horizontally flipped so that moving the right hand moves the 'pen' to the right of the screen.
+Controls: Add a 'Clear Canvas' button and a 'Download Image' button styled with a minimalist, futuristic glassmorphism UI.
+4. Deliverable
+Provide the complete code in a single structure. Ensure it includes the necessary boilerplate for camera permissions and a 'Start' button to initiate the video stream."
+
+Key Features Included for Content Creation:
+Black Background: Essential for making colors "pop" on smartphone screens (especially OLED).
+Neon Physics: By adding the shadowBlur and high-saturation colors, the output looks like a professional VFX edit rather than a basic web app.
+Pinch-to-Draw: This is the most intuitive gesture for viewers to understand immediately when watching a video.
+Next Step: You can paste this entire block into a coding AI, and it will generate the functional software for your "Air Draw" project.
